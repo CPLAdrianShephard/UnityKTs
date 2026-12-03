@@ -61,7 +61,9 @@ public class TimerManager : MonoBehaviour
     void StartMainTimer()
     {
         if (resources < 5 || isMainTimerRunning)
+        {
             return;
+        }
         resources -= 5;
         resourceText.text = ("Resources: " + resources);
         mainTimer = mainTimerDuration;
