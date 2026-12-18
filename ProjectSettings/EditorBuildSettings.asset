@@ -5,8 +5,17 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/KT-1.unity
     guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 0
+    path: Assets/Scenes/KT-9(Animation).unity
+    guid: 5c0b9ac09e9c30f40b6947eb8682b11c
+  - enabled: 1
+    path: Assets/Scenes/KT-6_MainMenu.unity
+    guid: 7ac83e341ece9394aa845fc822c37f69
+  - enabled: 1
+    path: Assets/Scenes/KT-6_GamePlay.unity
+    guid: d2a95d636739584449097973dc943af3
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
