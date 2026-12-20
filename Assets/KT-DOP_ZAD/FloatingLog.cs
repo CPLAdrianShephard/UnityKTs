@@ -20,34 +20,26 @@ public class FloatingLog : MonoBehaviour
     {
         PickNextCornerAndTargets();
     }
-
     private void Update()
     {
         if (IsWaiting)
         {
             PauseTimer += Time.deltaTime * WaveSpeed;
-
             if (PauseTimer >= PauseBetweenWaves)
             {
                 IsWaiting = false;
                 PauseTimer = 0f;
                 PickNextCornerAndTargets();
             }
-
             ApplyRotation();
             return;
         }
-
         PhaseTimer += Time.deltaTime * WaveSpeed;
-
         float normalizedPhase = Mathf.Clamp01(PhaseTimer);
         float waveFactor = Mathf.Sin(normalizedPhase * Mathf.PI);
-
         CurrentTiltX = StartTiltX + (TargetTiltX - StartTiltX) * waveFactor;
         CurrentTiltZ = StartTiltZ + (TargetTiltZ - StartTiltZ) * waveFactor;
-
         ApplyRotation();
-
         if (PhaseTimer >= 1f)
         {
             PhaseTimer = 0f;
@@ -57,19 +49,15 @@ public class FloatingLog : MonoBehaviour
             IsWaiting = true;
         }
     }
-
     private void PickNextCornerAndTargets()
     {
         int nextIndex = Random.Range(0, 4);
-
         while (nextIndex == LastCornerIndex)
         {
             nextIndex = Random.Range(0, 4);
         }
-
         LastCornerIndex = nextIndex;
         CurrentCornerIndex = nextIndex;
-
         StartTiltX = CurrentTiltX;
         StartTiltZ = CurrentTiltZ;
         switch (CurrentCornerIndex)
@@ -96,7 +84,6 @@ public class FloatingLog : MonoBehaviour
                 break;
         }
     }
-
     private void ApplyRotation()
     {
         Vector3 currentEuler = transform.localEulerAngles;

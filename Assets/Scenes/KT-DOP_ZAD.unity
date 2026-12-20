@@ -278,9 +278,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ef8b3d51e89771444b2eccb28a1846c5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FloatingLog
-  TiltAngle: 12
-  WaveSpeed: 2
-  PauseBetweenWaves: 0
+  TiltAngle: 15
+  WaveSpeed: 1
+  PauseBetweenWaves: 0.1
 --- !u!65 &1713726658
 BoxCollider:
   m_ObjectHideFlags: 0
